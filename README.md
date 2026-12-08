@@ -5,29 +5,6 @@
 ---
 
 ## Состав проекта
-
-| Файл | Описание |
-|------|----------|
-| `schema.sql` | Скрипт создания схемы БД и заполнения тестовыми данными |
-| `queries/01_tables.sql` | Список таблиц в схеме `public` |
-| `queries/02_menu_with_categories.sql` | Запрос 1 — INNER JOIN: позиции меню с категориями |
-| `queries/03_available_under_300.sql` | Запрос 2 — WHERE: доступные позиции до 300 руб. |
-| `queries/04_order_details.sql` | Запрос 3 — Multi-JOIN: полный состав заказов |
-| `queries/05_unordered_dishes.sql` | Запрос 4 — LEFT JOIN: невостребованные блюда |
-| `queries/06_revenue_by_category.sql` | Запрос 5 — SUM + GROUP BY: выручка по категориям |
-| `queries/07_loyal_customers.sql` | Запрос 6 — HAVING: постоянные клиенты > 700 руб. |
-| `queries/08_avg_check.sql` | Запрос 7 — SUBQUERY + AVG: средний чек выданных заказов |
-| `queries/09_insert_category.sql` | Запрос 8 — INSERT: добавление категории |
-| `queries/10_update_order_status.sql` | Запрос 9 — UPDATE: изменение статуса заказа |
-| `queries/11_delete_empty_cancelled.sql` | Запрос 10 — DELETE: удаление пустых отменённых заказов |
-| `main.cpp` | Программа на C++ (libpqxx), читает SQL из `queries/` |
-| `main.go` | Программа на Go (database/sql + lib/pq), читает SQL из `queries/` |
-| `go.mod` | Модуль Go и зависимость `github.com/lib/pq` |
-| `Makefile` | Сборка C++-версии |
-| `README.md` | Этот файл |
-
-**Важно:** все SQL-запросы хранятся в отдельных файлах папки `queries/`. Программа только читает файл, выполняет запрос и выводит результат. Чтобы изменить запрос, достаточно отредактировать соответствующий `.sql`-файл — перекомпиляция не требуется.
-
 ---
 
 ## Предметная область
